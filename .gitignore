@@ -1,0 +1,33 @@
+# Unified .gitignore for all projects in this repository.
+# Patterns containing a slash are prefixed with **/ so they match inside each project folder.
+
+# ===== TwoSortedArrayMedian (Scala / sbt) =====
+*.class
+*.log
+
+# sbt specific
+.cache/
+.history/
+.lib/
+**/dist/*
+target/
+lib_managed/
+src_managed/
+**/project/project/
+**/project/target/
+**/project/boot/
+**/project/plugins/project/
+
+# bloop and metals
+.bloop
+.bsp
+
+# metals
+**/project/metals.sbt
+.metals
+
+# Scala-IDE specific
+.scala_dependencies
+.worksheet
+.idea
+*.iml
